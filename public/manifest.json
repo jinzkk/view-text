@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "id": "alice",
+      "title": "Alice's Adventures in Wonderland",
+      "url": "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+      "sizeBytes": 174313
+    },
+    {
+      "id": "grimm",
+      "title": "Grimms' Fairy Tales",
+      "url": "https://www.gutenberg.org/cache/epub/2591/pg2591.txt",
+      "sizeBytes": 530865
+    },
+    {
+      "id": "sherlock",
+      "title": "The Adventures of Sherlock Holmes",
+      "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+      "sizeBytes": 594933
+    }
+  ]
+}
